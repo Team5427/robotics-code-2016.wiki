@@ -8,7 +8,7 @@ Important things that are not finished (feel free to add to this)
 ##Teleop
 
 
-- [ ] Task goes here
+- [ ] Write command for DoorOpener
 
 ##Autonomous
 
