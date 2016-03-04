@@ -1,5 +1,5 @@
 
-|PWM|PPM|         Name          |  
+|PWM|PDM|         Name          |  
 | --- | --- | ----------------- | 
 | 0 | 1 | Front Left            | 
 | 1 | 2 | Rear Left             |  
@@ -11,7 +11,7 @@
 | 7 | 8 | Left Arm              |  
 | 8 | 9 | Right Arm             |  
  
-|Relay|PPM|         Name        |
+|Relay|PDM|         Name        |
 | --- | --- | ------------------|  
 | 0 | 10| Intake                |  
 | 1 | 11| Scissor Lift          |   
